@@ -1,0 +1,1 @@
+var e=[{name:`Front time of an impulse wave`,lines:[`T_1=\\dfrac{T}{0.6}=1.67\\,T`],note:`$T$ is the time from 30% to 90% of the peak $V_p$. The straight line through these two points rises by 60% of $V_p$ in the time $T$, and by the whole peak in $T_1$.`,source:`Lecture 28`}];export{e as t};

@@ -1,0 +1,1 @@
+var e=[{name:`Current of the relay`,lines:[`I'=I\\times\\dfrac{5}{100}`],note:`This is for a current transformer with the ratio $100{:}5$. $I$ is the current in the line and $I'$ the current in the relay. The relay acts when $I'$ is above its setting.`,source:`Textbook, p.\xA0337 and 344`}];export{e as t};

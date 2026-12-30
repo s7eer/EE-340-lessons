@@ -1,1 +1,0 @@
-var e=[{name:`Order of the two voltages`,lines:[`V_p>V_s`],note:`The puncture voltage $V_p$ must always be higher than the flashover voltage $V_s$. An overvoltage then leads to an arc in the air and not to a hole in the insulator.`,source:`Lecture 15`}];export{e as t};

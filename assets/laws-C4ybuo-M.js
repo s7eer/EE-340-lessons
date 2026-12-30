@@ -1,0 +1,1 @@
+var e=[],t=[`Thermal, nuclear, hydro and wind plants drive a generator. Solar cells do not.`,`Thermal and nuclear plants make heat first. A combined cycle uses the heat of its gas twice.`,`Steam plants need cooling water and start slowly. Gas turbines and hydro plants start in minutes.`];export{t as n,e as t};

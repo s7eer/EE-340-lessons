@@ -1,0 +1,1 @@
+var e=[],t=[`With a single bus, a breaker that is out cuts off its circuit. When the bus is out, all circuits are cut off.`,`A transfer bus or a ring keeps a circuit in service while its breaker is out. A double bus does so only with two breakers for each circuit.`,`The choice depends on safety, reliability, cost and simplicity.`];export{t as n,e as t};

@@ -1,0 +1,1 @@
+var e=[],t=[`One line stands for the three conductors of a balanced three-phase system.`,`Each symbol stands for one piece of equipment, in the same order as in the real system.`,`The purpose of the diagram decides how much it shows.`];export{t as n,e as t};

@@ -1,1 +1,0 @@
-var e=[{name:`Current after the breaker closes`,lines:[`I=\\dfrac{E\\angle\\delta-V\\angle0^\\circ}{X\\angle90^\\circ}`],note:`$E$ and $V$ are the phase voltages on the two sides, and $\\delta$ is the angle by which $E$ leads $V$. $X$ is the reactance of one phase between them. Without a difference, no current flows.`,source:`Textbook, p.\xA043 and 44`}];export{e as t};

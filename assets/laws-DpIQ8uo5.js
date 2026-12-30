@@ -1,0 +1,1 @@
+var e=[],t=[`Radial: one path, lowest cost. Loop: two paths. Network: several paths and substations, highest reliability and cost.`,`The voltage falls in steps: 69 to 132\xA0kV, then 4.16 to 36\xA0kV, then 110 to 380\xA0V.`,`One phase on 3\xA0wires gives 110 and 220\xA0V. Three phases on 4\xA0wires give, for example, 127 and 220\xA0V.`];export{t as n,e as t};

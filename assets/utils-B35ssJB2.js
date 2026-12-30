@@ -1,0 +1,1 @@
+var e=`mb-3 text-[1.5rem] leading-tight font-semibold`,t=`cursor-pointer rounded-xs text-primary underline decoration-1 underline-offset-4 outline-none hover:decoration-2 focus-visible:ring-3 focus-visible:ring-ring`;export{e as n,t};
